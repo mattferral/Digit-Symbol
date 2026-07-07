@@ -1,0 +1,3 @@
+This is an implementaion of the Digit Symbol Substitution Test (DSST), one of the most common tests used in clinical neuropsychology.  It tests cognitive ability by assessing processing speed and short-term memory.  If you would like to learn more about the origins and implications of the test you can read about the test [here](https://pmc.ncbi.nlm.nih.gov/articles/PMC6291255/) or about the Wechler Adult Intelligence Scale (WAIS) [here](https://pmc.ncbi.nlm.nih.gov/articles/PMC8297006/).
+
+This implemention of the test consists of 9 digit-symbol pairs and a list of symbols to which the subject should enter the corresponding number as accurately and as fast as possible.  The digit-symbol pairs are generated at the start of each round.
